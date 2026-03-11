@@ -1,21 +1,17 @@
 
 const ideas = [
 
-"A detective discovers a hidden city beneath the ocean.",
-"A time traveler accidentally changes the future.",
-"A robot develops human emotions.",
-"A haunted mirror traps the souls of anyone who looks at it.",
-"A small town hides a dark supernatural secret.",
-"A princess escapes her kingdom to live as a thief.",
-"A scientist creates a portal to another universe.",
-"A mysterious book predicts the future.",
-"A group of strangers wake up on a strange island.",
-"A hacker discovers a government conspiracy.",
-"A magical forest where time stops.",
-"A boy discovers he can talk to animals.",
-"A hidden society controlling world events.",
-"A cursed object that brings bad luck.",
-"A spaceship lost beyond the galaxy."
+"A detective discovers a hidden city beneath the ocean",
+
+"A mysterious book that predicts the future",
+
+"A time traveler accidentally changes history",
+
+"A scientist opens a portal to another universe",
+
+"A haunted village where no one ages",
+
+"A hacker discovers a secret government project"
 
 ];
 
@@ -27,18 +23,26 @@ document.getElementById("ideaBox").innerText = idea;
 
 }
 
-function copyIdea(){
+function generateConcept(){
 
-let text = document.getElementById("ideaBox").innerText;
+let concept = `
 
-navigator.clipboard.writeText(text);
+In a quiet town surrounded by forests, strange events begin to happen.
+People start reporting mysterious lights in the sky and unusual sounds during the night.
 
-alert("Copied!");
+A curious young protagonist decides to investigate these strange events.
+While exploring an abandoned building on the edge of the town, they discover an old document that reveals a hidden secret.
 
-}
+The document talks about a powerful experiment that was conducted years ago.
+As the protagonist digs deeper, they realize the town is hiding something much bigger than anyone imagined.
 
-document.getElementById("modeToggle").onclick = function(){
+With the help of a few trusted friends, they begin uncovering clues that lead them to a hidden organization operating in secret.
+However, the deeper they go, the more dangerous the mystery becomes.
 
-document.body.classList.toggle("dark");
+Now the protagonist must decide whether to reveal the truth to the world or keep the secret hidden to protect everyone they care about.
+
+`;
+
+document.getElementById("ideaBox").innerText = concept;
 
 }
